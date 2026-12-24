@@ -1,0 +1,10 @@
+label,queue,priority
+browser-integration,Browser Integration,10
+agent-host,Agent Experience,20
+agents-window,Agent Experience,20
+agents-window-git,Agent Experience,20
+sessions-list,Agent Experience,20
+copilot-cli-agent,Agent Experience,20
+chat-subagents,Agent Experience,20
+git,Source Control,30
+scm,Source Control,30
