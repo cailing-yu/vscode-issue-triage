@@ -30,7 +30,9 @@ Of the 243 open issues in the snapshot, 24 matched a routing rule and 219 went
 to Manual Review. Across all 300 issues, 168 had no labels. These counts
 describe the sampled issues.
 
-[Open the Excel report](vscode_triage_report.xlsx)
+![Horizontal bar chart of open issues by queue: Manual Review 219, Agent Experience 9, Source Control 8, and Browser Integration 7.](images/open-issues-by-queue.png)
+
+[Download the Excel report (.xlsx)](https://github.com/cailing-yu/vscode-issue-triage/raw/refs/heads/main/vscode_triage_report.xlsx)
 
 ## How I verified the routing
 
